@@ -77,6 +77,3 @@ Kelvin     : 298.15 K
 
 **Sammarjeet Singh**
 
-## License
-
-This project is for educational purposes.
